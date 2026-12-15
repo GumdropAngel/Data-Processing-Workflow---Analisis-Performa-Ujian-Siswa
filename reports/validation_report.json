@@ -1,0 +1,19 @@
+{
+  "contract_version": "1.0.0",
+  "validated_at": "2026-12-15T01:31:27.951121+00:00",
+  "total_rows": 100000,
+  "valid_rows": 100000,
+  "quarantined_rows": 0,
+  "invalid_ratio": 0.0,
+  "max_invalid_ratio": 0.05,
+  "quarantine_reason_breakdown": {},
+  "missing_values_in_raw": {
+    "parent_education": 6526,
+    "previous_gpa": 7793,
+    "attendance_percentage": 9863,
+    "notes_quality": 8407,
+    "sleep_quality": 6994,
+    "device_availability": 2965,
+    "time_management_score": 9613
+  }
+}

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment & secrets
+.env
+
+# Data mentah & hasil proses besar (cukup simpan data/sample/ di Git)
+data/source/
+data/raw/
+data/staging/
+data/quarantine/
+*.duckdb
+*.duckdb.wal
+
+# Airflow & logs
+logs/
+airflow.db
+
+# OS / Editor
+.DS_Store
+Thumbs.db

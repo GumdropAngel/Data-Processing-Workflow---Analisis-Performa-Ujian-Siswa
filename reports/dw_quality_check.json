@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-12-15T01:32:09.954001+00:00",
+  "fact_count": 100000,
+  "dim_student_count": 100000,
+  "view_count": 100000,
+  "null_critical_count": 0,
+  "out_of_range_count": 0,
+  "checks": {
+    "fact_not_empty": true,
+    "fact_matches_dim_student": true,
+    "view_join_lossless": true,
+    "no_null_critical_metrics": true,
+    "valid_score_and_accuracy_ranges": true
+  },
+  "all_passed": true
+}

@@ -1,0 +1,71 @@
+{
+  "transformed_at": "2026-12-15T01:31:36.412610+00:00",
+  "initial_rows": 100000,
+  "final_rows": 100000,
+  "duplicates_removed": 0,
+  "rows_preserved_vs_dropna": 41940,
+  "rows_preserved_pct": 41.94,
+  "device_availability_restored_to_none": 2965,
+  "categorical_filled_with_unknown": {
+    "parent_education": 6526,
+    "notes_quality": 8407,
+    "sleep_quality": 6994
+  },
+  "numeric_medians_used": {
+    "previous_gpa": 2.78,
+    "attendance_percentage": 84.75,
+    "time_management_score": 79.0
+  },
+  "numeric_imputation_impact": {
+    "previous_gpa": {
+      "before": {
+        "count": 92207,
+        "mean": 2.7809,
+        "median": 2.78,
+        "std": 0.4782
+      },
+      "after": {
+        "count": 100000,
+        "mean": 2.7808,
+        "median": 2.78,
+        "std": 0.4592
+      }
+    },
+    "attendance_percentage": {
+      "before": {
+        "count": 90137,
+        "mean": 84.6169,
+        "median": 84.75,
+        "std": 7.9225
+      },
+      "after": {
+        "count": 100000,
+        "mean": 84.63,
+        "median": 84.75,
+        "std": 7.5217
+      }
+    },
+    "time_management_score": {
+      "before": {
+        "count": 90387,
+        "mean": 78.3986,
+        "median": 79.0,
+        "std": 14.1052
+      },
+      "after": {
+        "count": 100000,
+        "mean": 78.4564,
+        "median": 79.0,
+        "std": 13.4112
+      }
+    }
+  },
+  "engineered_features": [
+    "question_accuracy_pct",
+    "total_digital_study_hours",
+    "study_to_screen_ratio",
+    "score_improvement",
+    "is_pass",
+    "had_missing_data"
+  ]
+}
